@@ -1,0 +1,14 @@
+[
+  { "subject": "Math", "location": "Al Barsha", "price": 100, "spaces": 5, "image": "math.png" },
+  { "subject": "English", "location": "Dubai Marina", "price": 90, "spaces": 5, "image": "english.png" },
+  { "subject": "Science", "location": "JLT", "price": 110, "spaces": 5, "image": "science.png" },
+  { "subject": "Art", "location": "Jumeirah", "price": 80, "spaces": 5, "image": "art.png" },
+  { "subject": "Music", "location": "Downtown", "price": 120, "spaces": 5, "image": "music.png" },
+  { "subject": "Coding", "location": "Knowledge Park", "price": 150, "spaces": 5, "image": "coding.png" },
+  { "subject": "Football", "location": "Al Barsha", "price": 70, "spaces": 5, "image": "football.png" },
+  { "subject": "Swimming", "location": "Dubai Marina", "price": 130, "spaces": 5, "image": "swimming.png" },
+  { "subject": "Chess", "location": "Mirdif", "price": 60, "spaces": 5, "image": "chess.png" },
+  { "subject": "Robotics", "location": "Knowledge Park", "price": 160, "spaces": 5, "image": "robotics.png" },
+  { "subject": "Drama", "location": "Business Bay", "price": 85, "spaces": 5, "image": "drama.png" },
+  { "subject": "Arabic", "location": "Mirdif", "price": 75, "spaces": 5, "image": "arabic.png" }
+]
